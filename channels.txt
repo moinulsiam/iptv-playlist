@@ -1,0 +1,22 @@
+# One channel per line:  Name | YouTube link | Group (group optional)
+# Just paste the channel link (youtube.com/@name). "/live" is added automatically.
+# Lines starting with # are ignored. To disable a channel, put # in front.
+
+Jamuna TV | https://youtube.com/@jamunatvbd | News BD
+Independent TV | https://youtube.com/@IndependentTelevision | News BD
+DBC News | https://youtube.com/@dbcnewstv | News BD
+Ekattor TV | https://youtube.com/@ekattortelevision | News BD
+NTV News | https://youtube.com/@ntvdigitallive | News BD
+Channel 24 | https://youtube.com/@channel24digital | News BD
+Star News | https://youtube.com/@starnews.television | News BD
+BTV | https://youtube.com/@bangladeshtelevision-btv | News BD
+Channel One News | https://youtube.com/@channelonenewsbd | News BD
+Channel i | https://youtube.com/@channelilive24 | News BD
+RTV | https://youtube.com/@rtvlivebd | News BD
+ATN News | https://youtube.com/@atnnewslive | News BD
+Ekhon TV | https://youtube.com/@ekhontv | News BD
+Desh TV | https://youtube.com/@livedeshtv | News BD
+News24 | https://youtube.com/@news24livetv | News BD
+Somoy News | https://youtube.com/@somoynews360 | News BD
+Al Jazeera English | https://youtube.com/@aljazeeraenglish | News World
+DW News | https://youtube.com/@dwnews | News World
